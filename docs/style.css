@@ -1,0 +1,32 @@
+:root{--bg:#fff;--ink:#1d1d1f;--sub:#6e6e73;--line:#e5e5ea;--card:#f5f5f7;--accent:#0a84ff;--ok:#188038}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1c1e;--ink:#f2f2f7;--sub:#a1a1a6;--line:#3a3a3c;--card:#2c2c2e;--accent:#5eb0ff;--ok:#5fd07f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 -apple-system,"Segoe UI","Helvetica Neue","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 22px 80px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:34px}
+header .brand{font-weight:700;font-size:19px;color:var(--ink);text-decoration:none}
+header nav a{color:var(--sub);text-decoration:none;margin-left:18px;font-size:15px}
+header nav a:hover{color:var(--accent)}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:4px 12px;font:inherit;font-size:14px;cursor:pointer;margin-left:18px}
+h1{font-size:44px;line-height:1.15;margin:10px 0 12px;letter-spacing:-.5px}
+h2{font-size:26px;margin:54px 0 10px}
+h3{font-size:18px;margin:0 0 4px}
+.lead{font-size:20px;color:var(--sub);margin:0 0 26px;max-width:640px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 10px}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.note{color:var(--sub);font-size:14px;margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:18px 0}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card p{margin:4px 0;color:var(--sub);font-size:15px;line-height:1.55}
+.box{background:var(--card);border-left:4px solid var(--ok);border-radius:10px;padding:12px 16px;margin:16px 0}
+ol,ul{padding-left:22px}
+li{margin:5px 0}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--card)}
+a{color:var(--accent)}
+code{background:var(--card);border-radius:5px;padding:1px 6px;font-size:.92em}
+footer{color:var(--sub);font-size:14px;margin-top:60px;border-top:1px solid var(--line);padding-top:18px}
+[data-l]{display:none}
+html[data-lang=en] [data-l=en],html[data-lang=ko] [data-l=ko]{display:revert}

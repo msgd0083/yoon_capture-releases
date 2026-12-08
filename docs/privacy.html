@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YoonCapture — Privacy</title>
+<meta name="description" content="What YoonCapture does and does not do with your data.">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+</head>
+<body><div class="wrap">
+<header>
+  <a class="brand" href="./">YoonCapture</a>
+  <nav><a href="./" data-l="en">Home</a><a href="./" data-l="ko">처음으로</a><button class="lang" id="lang" type="button">EN / 한국어</button></nav>
+</header>
+
+<!-- ============ English ============ -->
+<div data-l="en">
+<h1>Privacy</h1>
+<p class="lead">Last updated: 2026-12-08. Short version: YoonCapture works on your computer. Your captures stay there.</p>
+
+<h2>What stays on your computer</h2>
+<ul>
+  <li>Screenshots, recordings, edited images and the library are saved only in the folder you choose.</li>
+  <li>Text extraction (OCR) runs on your device, using the operating system's own recognition (Apple Vision on Mac, Windows OCR on Windows). Images are not uploaded.</li>
+  <li>The microphone is used only if you turn on "include microphone" for recordings. The audio goes into the recording file on your computer.</li>
+  <li>There is no account, no sign-in, no advertising, and no usage analytics or tracking.</li>
+</ul>
+
+<h2>What the app sends over the internet</h2>
+<table>
+  <tr><th>What</th><th>To whom</th><th>When</th></tr>
+  <tr><td>Update check: asks for the latest version number and, if you accept, downloads the new version</td><td>GitHub (<code>api.github.com</code> and GitHub release downloads). GitHub sees your IP address as with any web request.</td><td>When the app starts (at most once a day), and when you choose "Check for updates"</td></tr>
+  <tr><td>Error reports (see below)</td><td>A server run by the developer, in South Korea</td><td><b>Only if you allow it</b></td></tr>
+</table>
+<p>Nothing else is sent.</p>
+
+<h2>Error reports (optional)</h2>
+<p>The first time you run the app it asks whether it may send error reports. Both choices look the same and nothing is pre-selected. If you decline, you can still use everything. If an error happens later, the app can ask again with the choices <b>Send once / Always send / Don't send</b>, and it shows you exactly what would be sent first. You can change your choice in Settings at any time. Nothing is sent before you agree; if the app quits unexpectedly, it asks on the next launch.</p>
+<p><b>A report contains:</b> the app name and version, the operating system version, the part of the app where the error happened, the error message, and a random install ID (generated on your computer; it is not linked to your name, account or device name).</p>
+<p><b>A report never contains:</b> screenshots or any image, recordings, extracted text, file contents, your user name, your device name or your email. Before sending, the app removes folder and file names, quoted names, email addresses and computer names from the error text (for example <code>/Users/jane/Desktop/contract.png</code> becomes <code>&lt;path&gt;.png</code>).</p>
+<p><b>What the server does:</b> it limits requests per hour and per day, does not store IP addresses (they are only held in memory for rate limiting), and automatically deletes reports after 90 days. Reports are used only to fix bugs and are not shared or sold.</p>
+
+<h2>Your choices and rights</h2>
+<ul>
+  <li>Turn error reports on or off in Settings at any time.</li>
+  <li>To have reports linked to your install ID deleted, open an issue (below) and include the install ID shown in the report preview. Reports are deleted automatically after 90 days in any case.</li>
+  <li>Uninstalling the app removes it; delete the capture folder yourself if you no longer want your captures.</li>
+</ul>
+
+<h2>Children</h2>
+<p>YoonCapture is a general-purpose tool and does not knowingly collect any information from children.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the date above changes and the new version is published on this page. Questions: <a href="https://github.com/msgd0083/yoon_capture-releases/issues">open an issue on GitHub</a>.</p>
+</div>
+
+<!-- ============ 한국어 ============ -->
+<div data-l="ko">
+<h1>개인정보 안내</h1>
+<p class="lead">최종 수정: 2026-12-08. 요약: 윤캡쳐는 내 컴퓨터 안에서 동작하고, 찍은 것은 거기에만 남아요.</p>
+
+<h2>내 컴퓨터 안에만 있는 것</h2>
+<ul>
+  <li>캡처·녹화·편집한 그림·보관함은 내가 정한 폴더에만 저장돼요.</li>
+  <li>글자 추출(OCR)은 내 기기에서 운영체제 자체 인식 기능(맥은 Apple Vision, 윈도우는 Windows OCR)으로 처리해요. 그림을 올리지 않아요.</li>
+  <li>마이크는 녹화에서 "마이크 소리도"를 켠 경우에만 쓰고, 소리는 내 컴퓨터의 녹화 파일에만 들어가요.</li>
+  <li>계정도, 로그인도, 광고도, 사용 통계·추적도 없어요.</li>
+</ul>
+
+<h2>앱이 인터넷으로 보내는 것</h2>
+<table>
+  <tr><th>무엇</th><th>어디로</th><th>언제</th></tr>
+  <tr><td>업데이트 확인: 최신 버전 번호를 묻고, 내가 받겠다고 하면 새 버전을 내려받아요</td><td>GitHub (<code>api.github.com</code>, GitHub 릴리스 다운로드). 다른 웹 요청처럼 GitHub 는 내 IP 주소를 볼 수 있어요.</td><td>앱을 켤 때(하루 한 번까지), 그리고 "업데이트 확인"을 누를 때</td></tr>
+  <tr><td>오류 보고 (아래 참고)</td><td>개발자가 운영하는 서버 (대한민국)</td><td><b>허용한 경우에만</b></td></tr>
+</table>
+<p>그 밖에는 아무것도 보내지 않아요.</p>
+
+<h2>오류 보고 (선택)</h2>
+<p>처음 실행할 때 오류 보고를 보내도 되는지 물어봐요. 두 버튼은 똑같이 생겼고 미리 골라진 것도 없어요. 허용하지 않아도 모든 기능을 그대로 쓸 수 있어요. 나중에 오류가 나면 <b>이번만 / 항상 / 보내지 않기</b> 중에 고르도록 다시 물을 수 있고, 보내기 전에 보낼 내용을 그대로 보여 줘요. 설정에서 언제든 바꿀 수 있어요. 동의하기 전에는 아무것도 보내지 않으며, 앱이 갑자기 꺼졌다면 다음 실행 때 물어봐요.</p>
+<p><b>보고에 들어가는 것:</b> 앱 이름·버전, 운영체제 버전, 오류가 난 곳, 오류 문구, 내 컴퓨터에서 만든 무작위 설치 ID(이름·계정·기기 이름과 연결되지 않아요).</p>
+<p><b>절대 들어가지 않는 것:</b> 캡처 그림 등 이미지, 녹화, 추출한 글자, 파일 내용, 사용자 이름, 기기 이름, 이메일. 보내기 전에 오류 문구에서 폴더·파일 이름, 따옴표 안의 이름, 이메일, 컴퓨터 이름을 지워요 (예: <code>/Users/hong/Desktop/계약서.png</code> → <code>&lt;경로&gt;.png</code>).</p>
+<p><b>서버가 하는 일:</b> 시간당·하루 요청 수를 제한하고, IP 주소는 저장하지 않으며(제한을 위해 메모리에만 잠깐 둬요), 90일이 지나면 보고를 자동으로 지워요. 오류를 고치는 데만 쓰고 다른 곳에 주거나 팔지 않아요.</p>
+
+<h2>선택권과 권리</h2>
+<ul>
+  <li>설정에서 언제든 오류 보고를 켜고 끌 수 있어요.</li>
+  <li>설치 ID에 연결된 보고를 지우고 싶으면 아래 이슈로 알려 주세요 (보내기 전 미리보기에 나오는 설치 ID 를 적어 주세요). 어차피 90일 뒤 자동으로 지워져요.</li>
+  <li>앱을 지우면 앱이 없어져요. 캡처 폴더는 필요 없으면 직접 지워 주세요.</li>
+</ul>
+
+<h2>어린이</h2>
+<p>윤캡쳐는 일반 도구이며 어린이의 정보를 일부러 모으지 않아요.</p>
+
+<h2>변경과 문의</h2>
+<p>내용이 바뀌면 위 날짜가 바뀌고 이 페이지에 새로 올려요. 문의는 <a href="https://github.com/msgd0083/yoon_capture-releases/issues">GitHub 이슈</a>로 남겨 주세요.</p>
+</div>
+
+<footer><span data-l="en">YoonCapture · <a href="./">Home</a></span><span data-l="ko">윤캡쳐(YoonCapture) · <a href="./">처음으로</a></span></footer>
+</div></body></html>
